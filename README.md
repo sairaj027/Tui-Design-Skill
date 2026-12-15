@@ -1,10 +1,31 @@
-<div align="center">
-
 # TUI Design Skill
 
+Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Works with Claude Code, OpenCode, Codex, ZCode, and any Agent Skills tool
+
+[![Release](https://img.shields.io/github/v/release/pageton/tui-design-skill)](https://github.com/pageton/tui-design-skill/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+## Table of contents
+
+- [What It Does](#what-it-does)
+- [When It Triggers](#when-it-triggers)
+- [Install](#install)
+- [Claude Code](#claude-code)
+- [Other agents (OpenCode, Codex, ZCode, …)](#other-agents-opencode-codex-zcode)
+- [Updating](#updating)
+- [Agent Compatibility](#agent-compatibility)
+- [What's Included](#whats-included)
+- [Development](#development)
+- [Skill Quality](#skill-quality)
+- [Example Projects](#example-projects)
+- [Example Prompts](#example-prompts)
+- [Design Philosophy](#design-philosophy)
+- [Framework Support](#framework-support)
+
+---
+
+<div align="center">
+
 [![skills.sh](https://skills.sh/b/pageton/tui-design-skill)](https://skills.sh/pageton/tui-design-skill)
-[![Release](https://img.shields.io/github/v/release/pageton/tui-design-skill)](https://github.com/pageton/tui-design-skill/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 </div>
 
@@ -337,6 +358,10 @@ The skill is opinionated about these defaults:
 | Ratatui + Crossterm | Rust | High-performance tools, long-running monitors |
 | Ink + React | TypeScript | Interactive CLIs, dev tools, JS-native workflows |
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-MIT — see [LICENSE](LICENSE).
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
